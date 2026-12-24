@@ -1,5 +1,5 @@
 <div align="justify">
-  Hi! I'm <a href="https://nnonnedev-ecru-nu.vercel.app/" target="_blank" rel="noopener noreferrer"><i>nnonne</i></a> — an Informatics graduate, developer, and FOSS enthusiast. My core focus is full-stack web and mobile development, with some interest in game and AI (ML/DL/NN) development. Beyond coding, I'm also passionate about Linux, open-source tech, home servers, and music production.
+  Hi! I'm <a href="https://nnonnedev-ecru-nu.vercel.app/" target="_blank" rel="noopener noreferrer"><i>nnonne</i></a> — an Informatics graduate, full stack developer, and FOSS enthusiast. My core focus is full-stack developer as in developing software such as web and mobile. Beyond coding, I'm also into Linux, open-source tech, home servers, and music production.
 </div>
 
 <br>
